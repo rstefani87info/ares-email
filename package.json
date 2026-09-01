@@ -19,5 +19,8 @@
   "homepage": "https://github.com/rstefani87info/ares-email.git#readme",
   "dependencies": {
     "@ares/messaging": "workspace:^"
+  },
+  "devDependencies": {
+    "@ares/scd": "workspace:^"
   }
 }
